@@ -1,0 +1,3 @@
+﻿  six_rab.cpp
+C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\six_rab\six_rab.cpp(157,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  six_rab.vcxproj -> C:\Users\1\Desktop\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\sispro_rab\six_rab\x64\Debug\six_rab.exe
